@@ -14081,7 +14081,7 @@ entities:
     - type: Transform
       parent: 1
       pos: 24.5,10.5
-- proto: GunSafeBaseArmorySL
+- proto: GunSafeSL
   entities:
   - uid: 2041
     components:
@@ -14231,6 +14231,14 @@ entities:
       pos: 15.5,-0.5
     - type: Fixtures
       fixtures: {}
+- proto: ITGComputerID
+  entities:
+  - uid: 2854
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 35.5,0.5
 - proto: JetpackMiniFilled
   entities:
   - uid: 2056
@@ -16359,7 +16367,7 @@ entities:
       parent: 1
       rot: 3.141592653589793 rad
       pos: 31.5,3.5
-- proto: SLVendingMachineSalvageITG
+- proto: SLVendingMachineSalvageITGWallMount
   entities:
   - uid: 2404
     components:
