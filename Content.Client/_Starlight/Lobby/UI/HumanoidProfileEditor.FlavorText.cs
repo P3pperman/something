@@ -23,7 +23,6 @@ public sealed partial class HumanoidProfileEditor
         TabContainer.SetTabTitle(Antags, Loc.GetString("humanoid-profile-editor-antags-tab"));
         TabContainer.SetTabTitle(Traits, Loc.GetString("humanoid-profile-editor-traits-tab"));
         TabContainer.SetTabTitle(BodyTab, Loc.GetString("humanoid-profile-editor-body-tab"));
-        TabContainer.SetTabTitle(VoiceTab, Loc.GetString("humanoid-profile-editor-voice-tab"));
         TabContainer.SetTabTitle(ICInfoTab, Loc.GetString("humanoid-profile-editor-ic-info-tab"));
         TabContainer.SetTabTitle(OOCInfoTab, Loc.GetString("humanoid-profile-editor-ooc-info-tab"));
     }
