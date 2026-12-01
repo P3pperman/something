@@ -91,5 +91,14 @@ Entries:
   id: 4401
   time: '2026-11-27T14:24:50.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/44
+- author: malyhob
+  changes:
+  - message: Disabled the Shit Station preset.
+    type: Remove
+  - message: The Night Shift event now only rolls when there is more than 10 players.
+    type: Tweak
+  id: 4701
+  time: '2026-12-01T18:33:40.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/47
 Order: -1
 
