@@ -7,9 +7,9 @@
   playTimeTracker: JobSalvageLead
   supervisors: job-supervisors-guild
   requirements:
-    - !type:RoleTimeRequirement
-      role: JobSalvageSpecialist
-      time: 36000 # Gear - change salvage time requirements
+    - !type:DepartmentTimeRequirement
+      department: ITG
+      time: 10h # Gear - change salvage time requirements
     # Gear-start - Population requirement
     - !type:PopulationRequirement
       requiredPopulation: 10
