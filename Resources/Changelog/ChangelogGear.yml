@@ -100,5 +100,12 @@ Entries:
   id: 4701
   time: '2026-12-01T18:33:40.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/47
+- author: malyhob
+  changes:
+  - message: Changed time requirements for Salvage roles.
+    type: Tweak
+  id: 4801
+  time: '2026-12-01T18:34:18.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/48
 Order: -1
 
