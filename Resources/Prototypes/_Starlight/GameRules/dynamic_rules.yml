@@ -38,11 +38,13 @@
           - !type:MaxRuleOccurenceCondition
           - !type:PlayerCountCondition
             min: 15
-        - id: DynamicShitStationEventScheduler
-          weight: 3
-          conditions:
-          - !type:HasBudgetCondition
-          - !type:MaxRuleOccurenceCondition
+        # Gear-start - kill shitstation
+        #- id: DynamicShitStationEventScheduler
+        #  weight: 3
+        #  conditions:
+        #  - !type:HasBudgetCondition
+        #  - !type:MaxRuleOccurenceCondition
+        # Gear-end - kill shitstation
       # Major Rules
       - !type:GroupSelector
         conditions:
@@ -409,11 +411,13 @@
           - !type:MaxRuleOccurenceCondition
           - !type:PlayerCountCondition
             min: 15
-        - id: DynamicShitStationEventScheduler
-          weight: 2
-          conditions:
-          - !type:HasBudgetCondition
-          - !type:MaxRuleOccurenceCondition
+        # Gear-start - kill shitstation
+        #- id: DynamicShitStationEventScheduler
+        #  weight: 2
+        #  conditions:
+        #  - !type:HasBudgetCondition
+        #  - !type:MaxRuleOccurenceCondition
+        # Gear-end - kill shitstation
       # Major Rules, Beta
       - !type:GroupSelector
         conditions:
