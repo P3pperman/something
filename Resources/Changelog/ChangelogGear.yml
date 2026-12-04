@@ -107,5 +107,12 @@ Entries:
   id: 4801
   time: '2026-12-01T18:34:18.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/48
+- author: Raylative
+  changes:
+  - message: Lobby-Art "Carp-Cult"
+    type: Add
+  id: 4901
+  time: '2026-12-04T14:22:45.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/49
 Order: -1
 
